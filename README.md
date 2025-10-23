@@ -1,4 +1,5 @@
-#Hey there, its Dosh ofcourse
+Hey there,
+<b>its Dosh</b> ofcourse
 Aint anything new really but Im doing my best that Im sure.👌<br/>
 student at UICT Innovation college🏫<br/>
 Pretty good at designing websites and applications🧑‍💻<br/>
